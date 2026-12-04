@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "paper-lantern",
+      "name": "Paper Lantern",
+      "author": "sonarium",
+      "description": "A warm paper-and-ink community example with a dark lantern palette.",
+      "tags": [
+        "community",
+        "example"
+      ],
+      "palette": [
+        "#f2d7dd",
+        "#ffffff",
+        "#d6336c",
+        "#170a0e"
+      ],
+      "path": "https://raw.githubusercontent.com/sonariumapp/sonarium-community-themes/main/themes/paper-lantern.json",
+      "sha256": "4d06e3e4e0e5cb81c5a0a8397b15bf3a3a44b99aca5766842d9bfa4d186cefd9"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "sonarium-community-themes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Community themes for Sonarium, checked and routed through sonarium-themes.",
+  "scripts": {
+    "new": "node scripts/new-theme.mjs",
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build-index.mjs",
+    "check": "npm run validate && node scripts/build-index.mjs --check"
+  },
+  "devDependencies": {}
+}
