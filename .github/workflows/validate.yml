@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   validate:
@@ -18,21 +18,9 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm install --no-audit --no-fund
+      - run: npm ci
       - name: Validate themes
         run: npm run validate
-      - name: Build index
+      - name: Check generated index
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        run: npm run build
-      - name: Commit generated index
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        run: |
-          if [ -z "$(git status --porcelain community-themes.json)" ]; then
-            echo "nothing to commit"
-            exit 0
-          fi
-          git config user.name "sonarium-themes-bot"
-          git config user.email "sonarium-themes-bot@users.noreply.github.com"
-          git add community-themes.json
-          git commit -m "chore: build community theme index"
-          git push
+        run: npm run check
