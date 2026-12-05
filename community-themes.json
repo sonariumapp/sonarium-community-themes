@@ -16,7 +16,7 @@
         "#d6336c",
         "#170a0e"
       ],
-      "path": "https://raw.githubusercontent.com/sonariumapp/sonarium-community-themes/main/themes/paper-lantern.json",
+      "path": "https://git.cafe/api/repos/sonariumapp/sonarium-community-themes/raw?ref=main&path=themes/paper-lantern.json",
       "sha256": "4d06e3e4e0e5cb81c5a0a8397b15bf3a3a44b99aca5766842d9bfa4d186cefd9"
     }
   ]

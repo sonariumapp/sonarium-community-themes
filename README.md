@@ -1,9 +1,9 @@
 # sonarium-community-themes
 
-Community theme submissions for [Sonarium](https://github.com/sonariumapp/sonarium).
+Community theme submissions for [Sonarium](https://git.cafe/sonariumapp/sonarium).
 
 Accepted themes are promoted into
-[sonarium-themes](https://github.com/sonariumapp/sonarium-themes), which is the
+[sonarium-themes](https://git.cafe/sonariumapp/sonarium-themes), which is the
 registry the Android app reads. This repo is the submission and checking layer,
 not a second live registry.
 
