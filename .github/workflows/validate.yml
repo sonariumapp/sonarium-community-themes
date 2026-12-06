@@ -14,13 +14,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
+
       - run: npm ci
+
       - name: Validate themes
+        if: github.event_name != 'push'
         run: npm run validate
-      - name: Check generated index
+
+      - name: Validate and check the generated index
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: npm run check
