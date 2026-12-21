@@ -8,3 +8,7 @@
 
 Keep the diff to one theme file. Do not edit `community-themes.json` by hand;
 CI builds it. Do not add remote assets or executable content.
+
+## behavior
+
+[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) (technical scope only, no politics, no harassment, stay neutral).
